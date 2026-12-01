@@ -24,7 +24,6 @@
 
         <section class="hero">
             <h2>Spending History</h2>
-
             <p>
                 Review your expenses, organize your purchases,
                 and understand where your money goes.
@@ -32,37 +31,32 @@
         </section>
 
         <section class="summary">
-            <h2>Expense Overview</h2>
+            <h2>Spending Summary</h2>
 
-            <div class="cards">
+            <div class="card">
+                <h3>Total Expenses</h3>
+                <p id="historyExpenseCount">0</p>
+            </div>
 
-                <article class="card">
-                    <h3>Total Expenses</h3>
-                    <p>$0</p>
-                </article>
+            <div class="card">
+                <h3>Total Spent</h3>
+                <p id="historyTotalSpent">$0.00</p>
+            </div>
 
-                <article class="card">
-                    <h3>Total Spent</h3>
-                    <p>$0.00</p>
-                </article>
-
-                <article class="card">
-                    <h3>Top Category</h3>
-                    <p>None</p>
-                </article>
-
+            <div class="card">
+                <h3>Top Category</h3>
+                <p id="historyTopCategory">None</p>
             </div>
         </section>
 
-          <p class="no expenses">
-        No expenses at this moment!
-         </p>
-</section>
-
+        <section class="history">
+            <h2>Recent Expenses</h2>
+            <ul id="historyList"></ul>
+            <p id="emptyHistory">No expenses at this moment!</p>
+        </section>
 
         <section class="expense-section">
-            <h2> Tips</h2>
-
+            <h2>Tips</h2>
             <p>
                 Review your spending regularly to identify patterns
                 and decide where you may want to save money.
@@ -74,8 +68,6 @@
     <footer>
         <p>&copy; 2026 SpendWatch Expense Tracker</p>
     </footer>
-
+    <script src="script.js"></script>
 </body>
 </html>
-
-
